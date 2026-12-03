@@ -1,0 +1,282 @@
+[
+ {
+  "slot": "hero",
+  "status": "downloaded",
+  "file": "hero.jpg",
+  "pexels_id": "6586871",
+  "source_url": "https://images.pexels.com/photos/6586871/pexels-photo-6586871.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/6586871/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "slot": "hero_strip",
+  "status": "downloaded",
+  "file": "hero_strip.jpg",
+  "pexels_id": "11372382",
+  "source_url": "https://images.pexels.com/photos/11372382/pexels-photo-11372382.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/11372382/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "slot": "plant_snake",
+  "status": "downloaded",
+  "file": "plant_snake.jpg",
+  "pexels_id": "29218657",
+  "source_url": "https://images.pexels.com/photos/29218657/pexels-photo-29218657.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/29218657/",
+  "w": 826,
+  "h": 1400
+ },
+ {
+  "slot": "plant_jade",
+  "status": "downloaded",
+  "file": "plant_jade.jpg",
+  "pexels_id": "36177544",
+  "source_url": "https://images.pexels.com/photos/36177544/pexels-photo-36177544.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/36177544/",
+  "w": 1054,
+  "h": 1400
+ },
+ {
+  "slot": "plant_spider",
+  "status": "downloaded",
+  "file": "plant_spider.jpg",
+  "pexels_id": "37309602",
+  "source_url": "https://images.pexels.com/photos/37309602/pexels-photo-37309602.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/37309602/",
+  "w": 788,
+  "h": 1400
+ },
+ {
+  "slot": "plant_bamboo",
+  "status": "downloaded",
+  "file": "plant_bamboo.jpg",
+  "pexels_id": "29206803",
+  "source_url": "https://images.pexels.com/photos/29206803/pexels-photo-29206803.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/29206803/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "plant_money",
+  "status": "downloaded",
+  "file": "plant_money.jpg",
+  "pexels_id": "1374879",
+  "source_url": "https://images.pexels.com/photos/1374879/pexels-photo-1374879.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/1374879/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "plant_syngonium",
+  "status": "downloaded",
+  "file": "plant_syngonium.jpg",
+  "pexels_id": "15147839",
+  "source_url": "https://images.pexels.com/photos/15147839/pexels-photo-15147839.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/15147839/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "plant_dracaena",
+  "status": "downloaded",
+  "file": "plant_dracaena.jpg",
+  "pexels_id": "4299019",
+  "source_url": "https://images.pexels.com/photos/4299019/pexels-photo-4299019.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/4299019/",
+  "w": 930,
+  "h": 1400
+ },
+ {
+  "slot": "plant_rubber",
+  "status": "downloaded",
+  "file": "plant_rubber.jpg",
+  "pexels_id": "8989427",
+  "source_url": "https://images.pexels.com/photos/8989427/pexels-photo-8989427.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/8989427/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "plant_aglaonema",
+  "status": "downloaded",
+  "file": "plant_aglaonema.jpg",
+  "pexels_id": "12243538",
+  "source_url": "https://images.pexels.com/photos/12243538/pexels-photo-12243538.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/12243538/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "plant_fern",
+  "status": "downloaded",
+  "file": "plant_fern.jpg",
+  "pexels_id": "3854749",
+  "source_url": "https://images.pexels.com/photos/3854749/pexels-photo-3854749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/3854749/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "plant_croton",
+  "status": "downloaded",
+  "file": "plant_croton.jpg",
+  "pexels_id": "36684052",
+  "source_url": "https://images.pexels.com/photos/36684052/pexels-photo-36684052.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/36684052/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "plant_statement",
+  "status": "downloaded",
+  "file": "plant_statement.jpg",
+  "pexels_id": "35856959",
+  "source_url": "https://images.pexels.com/photos/35856959/pexels-photo-35856959.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/35856959/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "service_landscape",
+  "status": "downloaded",
+  "file": "service_landscape.jpg",
+  "pexels_id": "33821319",
+  "source_url": "https://images.pexels.com/photos/33821319/pexels-photo-33821319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/33821319/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "service_mali",
+  "status": "downloaded",
+  "file": "service_mali.jpg",
+  "pexels_id": "5529603",
+  "source_url": "https://images.pexels.com/photos/5529603/pexels-photo-5529603.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/5529603/",
+  "w": 933,
+  "h": 1400
+ },
+ {
+  "slot": "service_rental",
+  "status": "downloaded",
+  "file": "service_rental.jpg",
+  "pexels_id": "8297857",
+  "source_url": "https://images.pexels.com/photos/8297857/pexels-photo-8297857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/8297857/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "service_kitchen",
+  "status": "downloaded",
+  "file": "service_kitchen.jpg",
+  "pexels_id": "14007005",
+  "source_url": "https://images.pexels.com/photos/14007005/pexels-photo-14007005.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/14007005/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "slot": "gallery_terrace",
+  "status": "downloaded",
+  "file": "gallery_terrace.jpg",
+  "pexels_id": "19369064",
+  "source_url": "https://images.pexels.com/photos/19369064/pexels-photo-19369064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/19369064/",
+  "w": 1050,
+  "h": 1400
+ },
+ {
+  "slot": "gallery_balcony",
+  "status": "downloaded",
+  "file": "gallery_balcony.jpg",
+  "pexels_id": "38658640",
+  "source_url": "https://images.pexels.com/photos/38658640/pexels-photo-38658640.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/38658640/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "slot": "gallery_office",
+  "status": "downloaded",
+  "file": "gallery_office.jpg",
+  "pexels_id": "6274242",
+  "source_url": "https://images.pexels.com/photos/6274242/pexels-photo-6274242.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/6274242/",
+  "w": 1050,
+  "h": 1400
+ },
+ {
+  "slot": "gallery_hamper",
+  "status": "downloaded",
+  "file": "gallery_hamper.jpg",
+  "pexels_id": "9507280",
+  "source_url": "https://images.pexels.com/photos/9507280/pexels-photo-9507280.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/9507280/",
+  "w": 1400,
+  "h": 935
+ },
+ {
+  "slot": "gallery_beds",
+  "status": "downloaded",
+  "file": "gallery_beds.jpg",
+  "pexels_id": "28965888",
+  "source_url": "https://images.pexels.com/photos/28965888/pexels-photo-28965888.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/28965888/",
+  "w": 932,
+  "h": 1400
+ },
+ {
+  "slot": "gallery_event",
+  "status": "downloaded",
+  "file": "gallery_event.jpg",
+  "pexels_id": "35985211",
+  "source_url": "https://images.pexels.com/photos/35985211/pexels-photo-35985211.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/35985211/",
+  "w": 1200,
+  "h": 801
+ },
+ {
+  "slot": "blog_summer",
+  "status": "downloaded",
+  "file": "blog_summer.jpg",
+  "pexels_id": "4944058",
+  "source_url": "https://images.pexels.com/photos/4944058/pexels-photo-4944058.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "pexels_page": "https://www.pexels.com/photo/4944058/",
+  "w": 1400,
+  "h": 933
+ },
+ {
+  "slot": "blog_monsoon",
+  "status": "downloaded",
+  "file": "blog_monsoon.jpg",
+  "pexels_id": "11976647",
+  "source_url": "https://images.pexels.com/photos/11976647/pexels-photo-11976647.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/11976647/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "blog_water",
+  "status": "downloaded",
+  "file": "blog_water.jpg",
+  "pexels_id": "6912807",
+  "source_url": "https://images.pexels.com/photos/6912807/pexels-photo-6912807.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/6912807/",
+  "w": 1200,
+  "h": 800
+ },
+ {
+  "slot": "contact",
+  "status": "downloaded",
+  "file": "contact.jpg",
+  "pexels_id": "12210458",
+  "source_url": "https://images.pexels.com/photos/12210458/pexels-photo-12210458.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "pexels_page": "https://www.pexels.com/photo/12210458/",
+  "w": 1200,
+  "h": 800
+ }
+]
